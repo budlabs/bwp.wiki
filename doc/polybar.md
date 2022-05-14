@@ -1,5 +1,3 @@
-# Script: bwpcontrol
-
 This is a custom [polybar] module that was created
 for a [screencast] on the [budlabs youtube channel].
 

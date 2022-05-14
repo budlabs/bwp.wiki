@@ -1,5 +1,3 @@
-# customizing i3lock
-
 When **bwp** is executed with the `--lock` option, `i3lock(1)` will lock the computer with the selected wallpaper. Before locking however the image is piped through `imagemagick(1)` to make sure all images will be accepted by **i3lock**.
 (*the vanilla version of i3lock only supports `.png` images otherwise*). If a multimonitor setup is active, the blurred version of the wallpaper will get stretched over all screens, with the default image on the currently active monitor.  
 It is possible to add additional options both to **i3lock** and **imagemagick** by either using the environment variables:  

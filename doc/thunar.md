@@ -1,5 +1,3 @@
-# add a custom action to thunar
-
 One of the best features of the [Thunar file manager] are [custom actions].
 By adding a custom action (`Edit -> Configure custom actions ...`) with the command:  
 
